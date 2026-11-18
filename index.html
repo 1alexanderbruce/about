@@ -2,32 +2,107 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alexander Bruce | Research and Data Tooling</title>
+    <meta name="description" content="Alexander Bruce is a research assistant at the Federal Reserve Board who builds datasets, estimation methods and data tools for consumer finance research.">
+    <meta name="theme-color" content="#0a58a8">
+    <link rel="canonical" href="https://1alexanderbruce.github.io/about/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
-    <title>Alexander Bruce - About</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alexander Bruce | Research and Data Tooling">
+    <meta property="og:description" content="Research assistant at the Federal Reserve Board. I turn messy financial data into reliable metrics, research, and tools.">
+    <meta property="og:url" content="https://1alexanderbruce.github.io/about/">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alexander Bruce",
+        "url": "https://1alexanderbruce.github.io/about/",
+        "jobTitle": "Research Assistant",
+        "worksFor": {"@type": "Organization", "name": "Board of Governors of the Federal Reserve System"},
+        "alumniOf": "Gannon University",
+        "sameAs": [
+            "https://github.com/1alexanderbruce",
+            "https://www.linkedin.com/in/alexander-bruce-979b7721a/",
+            "https://scholar.google.com/citations?user=eqysuhUAAAAJ"
+        ]
+    }
+    </script>
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">About</a></li>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="inner">
+            <a class="site-name" href="index.html">Alexander Bruce</a>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section id="about">
-            <h1>About</h1>
-            <img src="unnamed.jpg" alt="A brief description of the image" class="profile-image">
-            <p>I am a 2025 graduate of Gannon University where I majored in economics and minored in statistics. Since June 2025 I have worked as a Research Assistant in the Division of Research & Statistics at the Federal Reserve Board. Previously, I worked as an intern at the Board starting in May 2023. I have experience R, Python, STATA and SQL.</p>
+    <main id="main">
+        <section class="hero">
+            <img class="avatar" src="profile.jpg" alt="Portrait of Alexander Bruce" width="120" height="120">
+            <div class="hero-text">
+                <h1>Alexander Bruce</h1>
+                <p class="lead">Research assistant at the Federal Reserve Board. I turn messy financial data into reliable metrics, research, and tools.</p>
+            </div>
         </section>
+
+        <p>I work in the Consumer Finance Section of the Board's Division of Research and Statistics, building datasets, estimation methods and data pipelines for research on household and consumer credit, including Buy Now, Pay Later. I graduated summa cum laude from Gannon University (B.S.B.A. in Economics, minor in Statistics) and am taking Applied and Computational Mathematics coursework at Johns Hopkins University.</p>
+
+        <p class="actions">
+            <a class="button primary" href="cv.pdf">Download CV</a>
+            <a class="button" href="https://github.com/1alexanderbruce" target="_blank" rel="noopener">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/alexander-bruce-979b7721a/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="button" href="mailto:1alexanderbruce@gmail.com">Email</a>
+        </p>
+
+        <h2>Featured work</h2>
+        <div class="cards">
+            <article class="card">
+                <h3><a href="https://github.com/1alexanderbruce/sec-rag" target="_blank" rel="noopener">SEC Filing Q&amp;A</a></h3>
+                <p>Ask questions about SEC filings and get answers grounded in the filing text. Pulls filings from EDGAR, extracts tables and XBRL facts, and answers with retrieved passages as evidence.</p>
+                <ul class="tags"><li>Python</li><li>LangChain</li><li>FAISS</li><li>EDGAR</li></ul>
+            </article>
+            <article class="card">
+                <h3><a href="https://github.com/1alexanderbruce/bnpl-metrics" target="_blank" rel="noopener">Config-driven metrics pipeline</a></h3>
+                <p>Declare a metric once and the engine pulls its inputs from filings, spreadsheets and PDFs, converts units explicitly, validates the result and keeps an audit trail. Nothing falls back silently.</p>
+                <ul class="tags"><li>Python</li><li>LLM extraction</li><li>YAML</li><li>pytest</li></ul>
+            </article>
+        </div>
+        <p><a href="projects.html">All projects</a></p>
+
+        <h2>Latest research</h2>
+        <p><a href="https://www.federalreserve.gov/econres/notes/feds-notes/buy-now-pay-later-beyond-pay-in-4-a-comprehensive-product-overview-20260605.html" target="_blank" rel="noopener">&ldquo;Buy Now, Pay Later&rdquo; Beyond &ldquo;Pay in 4&rdquo;: A Comprehensive Product Overview</a><br>
+        <span class="muted">FEDS Notes, 2026. With Nina Acree, Kayleigh Barnes and Simona Hannon.</span></p>
+        <p><a href="research.html">All research</a></p>
+
+        <h2>Skills</h2>
+        <dl class="facts">
+            <dt>Languages</dt>
+            <dd>R, Stata, Python, SQL, HTML/CSS/JavaScript, LaTeX</dd>
+            <dt>Data and modeling</dt>
+            <dd>Panel data, econometrics, statistical modeling, web scraping, data cleaning and validation</dd>
+            <dt>LLM tooling</dt>
+            <dd>Retrieval-augmented generation, LangChain, FAISS, Claude API</dd>
+            <dt>Credential</dt>
+            <dd>Google Professional Data Analytics Certification</dd>
+        </dl>
     </main>
 
-    <footer>
-        <p>&copy; 2025 Alexander Bruce | <a href="mailto:1alexanderbruce@gmail.com">Email me</a></p>
+    <footer class="site-footer">
+        <div class="inner">
+            <p>&copy; 2026 Alexander Bruce &middot; <a href="mailto:1alexanderbruce@gmail.com">1alexanderbruce@gmail.com</a></p>
+            <p>Views expressed here are my own and do not necessarily reflect those of the Board of Governors of the Federal Reserve System or its staff.</p>
+        </div>
     </footer>
 </body>
 </html>

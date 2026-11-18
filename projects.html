@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Alexander Bruce</title>
+    <meta name="description" content="Data tools and pipelines by Alexander Bruce: an SEC filing Q&amp;A app, a config-driven metrics pipeline, and data work in consumer credit.">
+    <meta name="theme-color" content="#0a58a8">
+    <link rel="canonical" href="https://1alexanderbruce.github.io/about/projects.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | Alexander Bruce">
+    <meta property="og:description" content="Data tools and pipelines for consumer finance research.">
+    <meta property="og:url" content="https://1alexanderbruce.github.io/about/projects.html">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="inner">
+            <a class="site-name" href="index.html">Alexander Bruce</a>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <h1>Projects</h1>
+        <p class="lead">Tools and pipelines for turning financial documents and credit data into dependable numbers.</p>
+
+        <h2>Open source</h2>
+        <p class="muted">These are generalized, open-source versions of tooling I built in my role at the Federal Reserve Board. They contain no Board data or non-public estimates.</p>
+        <div class="cards">
+            <article class="card">
+                <h3><a href="https://github.com/1alexanderbruce/sec-rag" target="_blank" rel="noopener">SEC Filing Q&amp;A</a></h3>
+                <p><strong>What it does.</strong> Ask questions about SEC filings and get answers grounded in the filing text.</p>
+                <p><strong>How it works.</strong> Downloads filings from EDGAR by ticker, form type and date range; extracts text, inline XBRL facts, tables and 6-K/8-K exhibits; caches embeddings in a local FAISS index; and answers with an LLM using the retrieved passages. Includes batch Q&amp;A, per-query cost estimates and a Gradio web app, and works with any OpenAI-compatible API.</p>
+                <ul class="tags"><li>Python</li><li>LangChain</li><li>FAISS</li><li>Gradio</li><li>EDGAR API</li></ul>
+            </article>
+            <article class="card">
+                <h3><a href="https://github.com/1alexanderbruce/bnpl-metrics" target="_blank" rel="noopener">Config-driven metrics pipeline</a></h3>
+                <p><strong>What it does.</strong> Calculates financial metrics from SEC filings, spreadsheets and PDFs, with LLM-assisted extraction.</p>
+                <p><strong>How it works.</strong> A metric is declared in YAML (formula, inputs, sources, sanity limits). The engine converts units explicitly, labels any value that used a fallback, flags implausible results for review, and never lets a failed refresh overwrite a good value. Every result carries its inputs and sources. Covered by 184 automated tests.</p>
+                <ul class="tags"><li>Python</li><li>LLM extraction</li><li>YAML</li><li>pytest</li><li>Gradio</li></ul>
+            </article>
+        </div>
+
+        <h2>Work at the Federal Reserve Board</h2>
+        <p class="muted">Described at a high level. No Board data, code or results are shown here.</p>
+        <div class="cards">
+            <article class="card">
+                <h3>Estimating credit access by income tract</h3>
+                <p>Estimated the share of the population with a credit score by income tract, correcting for records that do not correspond to distinct consumers and calibrating to external population benchmarks.</p>
+                <ul class="tags"><li>Statistical modeling</li><li>Machine learning</li><li>Calibration</li></ul>
+            </article>
+            <article class="card">
+                <h3>Modernizing a quarterly data production pipeline</h3>
+                <p>Modernized the quarterly production pipeline for consumer-credit panel data products in the Consumer Finance Section.</p>
+                <ul class="tags"><li>Data engineering</li><li>Reproducibility</li></ul>
+            </article>
+            <article class="card">
+                <h3>Selenium MCP server</h3>
+                <p>Built a locally hosted MCP server using Selenium to enable browser automation with Claude Code within Board restrictions, in compliance with the Board's AI program and Research Library.</p>
+                <ul class="tags"><li>Selenium</li><li>MCP</li><li>Claude Code</li></ul>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="inner">
+            <p>&copy; 2026 Alexander Bruce &middot; <a href="mailto:1alexanderbruce@gmail.com">1alexanderbruce@gmail.com</a></p>
+            <p>Views expressed here are my own and do not necessarily reflect those of the Board of Governors of the Federal Reserve System or its staff.</p>
+        </div>
+    </footer>
+</body>
+</html>
